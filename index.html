@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>A very serious presentation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Each <section class="slide"> is one slide. Copy, delete or reorder them freely:
+     the counter and the progress bar update by themselves. -->
+<main id="deck">
+
+  <section class="slide split yellow">
+    <div class="text">
+      <h1 class="big">I am nice.</h1>
+      <p>I hold doors open. I ask how your day was and then I listen to the answer. I would give you my last fry, and I would only look a little bit sad about it.</p>
+    </div>
+    <figure class="photo"><img src="images/nice.jpg" alt=""></figure>
+  </section>
+
+  <section class="slide split flip sky">
+    <div class="text">
+      <h2 class="big">I am loyal.</h2>
+      <p>Golden retriever levels of loyal. You text, I reply. You need someone on your side, I'm there before I even know what the argument is about.</p>
+    </div>
+    <figure class="photo"><img src="images/loyal.jpg" alt=""></figure>
+  </section>
+
+  <section class="slide split green">
+    <div class="text">
+      <h2 class="big">I take care of my body.</h2>
+      <p>I work out. I drink water. I even stretch, sometimes. This is a well-maintained boy, and I think that deserves some recognition.</p>
+    </div>
+    <figure class="photo"><img src="images/meditate.jpg" alt=""></figure>
+  </section>
+
+  <section class="slide split flip lilac">
+    <div class="text">
+      <h2 class="big">I give good massages.</h2>
+      <p>Shoulders, back, feet, whatever hurts. No timer and no complaining. My hands are ready whenever you ask.</p>
+    </div>
+    <figure class="photo"><img src="images/massage.jpg" alt=""></figure>
+  </section>
+
+  <section class="slide split pink">
+    <div class="text">
+      <h2 class="big">I'll buy you flowers. And a date.</h2>
+      <p>You pick the flowers and you pick the place. I bring my wallet, a clean shirt and my very best behaviour.</p>
+    </div>
+    <figure class="photo"><img src="images/flower.jpg" alt=""></figure>
+  </section>
+
+  <!-- The begging. script.js fills #pleases while this slide is open. -->
+  <section class="slide red" id="beg">
+    <div id="pleases" aria-hidden="true"></div>
+    <div class="ask">
+      <h2 id="question">Please call me a good boy.</h2>
+      <div class="answers">
+        <button id="yes">Fine. Good boy.</button>
+        <button id="no">No</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<button id="sound">Play music</button>
+<nav aria-label="Slides">
+  <button id="prev" aria-label="Previous slide">&#8592;</button>
+  <span id="count" aria-live="polite"></span>
+  <button id="next" aria-label="Next slide">&#8594;</button>
+</nav>
+<div id="bar"></div>
+
+<script src="music.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
